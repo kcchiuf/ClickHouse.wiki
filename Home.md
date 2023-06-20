@@ -9,6 +9,6 @@
 `docker run --name my-clickhouse-server --ulimit nofile=262144:262144 kcchiuf/clickhouse:v23.5.3`
 
 #### docker push
-`docker tag local-image:tagname new-repo:tagname`
+`docker tag kcchiuf/clickhouse:v23.5.3 kcchiuf/clickhouse:v23.5.3`
 
-`docker push new-repo:tagname`
+`docker push kcchiuf/clickhouse:v23.5.3`
